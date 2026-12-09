@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these documents, please cite them as below."
+title: "From object to dataset: principles for digitised cultural heritage"
+version: "0.1"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+repository-code: "https://github.com/dstr-lab/from-object-to-dataset"
+authors:
+  - family-names: Stecker
+    given-names: David
+keywords:
+  - persistent identifiers
+  - ARK
+  - linked open data
+  - Linked Art
+  - cultural heritage
+  - digitisation
